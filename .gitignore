@@ -41,3 +41,8 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Your own Firebase values
+/firebase.env.json
+google-services.json
+GoogleService-Info.plist
